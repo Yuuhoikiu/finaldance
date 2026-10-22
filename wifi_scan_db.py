@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-wifi_scan_db.py — yuuhikui (ESP32-C5) 扫描数据流式入库工具
+wifi_scan_db.py — FinalDance (ESP32-C5) 扫描数据流式入库工具
 
 通过 Server-Sent Events (SSE) 从开发板实时接收 WiFi 扫描数据，
 增量写入本地 SQLite 数据库（以 BSSID 为主键去重），并提供
 查询 / 统计 / 导出 / 去重清理等基本操作。
 
 前置条件：
-  1. 电脑连接到开发板热点 "yuuhikui"（密码 h4ck3rm4n）
+  1. 电脑连接到开发板热点 "FinalDance"（密码 finaldance）
   2. 能通过浏览器打开 http://192.168.4.1/
 
 用法示例：
@@ -185,7 +185,7 @@ def run_collect(args):
         print("[i] 开发板在线，初始快照已入库。")
     except Exception as e:
         print(f"[!] 无法连接开发板（{e}）")
-        print("[!] 请确认：1) 电脑已连接热点 yuuhikui；2) 浏览器能打开 "
+        print("[!] 请确认：1) 电脑已连接热点 FinalDance；2) 浏览器能打开 "
               f"http://{args.host}/")
         if args.once:
             return 1
@@ -351,7 +351,7 @@ def run_dedup(args):
 
 def main():
     ap = argparse.ArgumentParser(
-        description="yuuhikui (ESP32-C5) 扫描数据流式入库工具（SSE + SQLite 增量更新 + 去重）")
+        description="FinalDance (ESP32-C5) 扫描数据流式入库工具（SSE + SQLite 增量更新 + 去重）")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("collect", help="SSE 流式接收扫描数据并增量入库")

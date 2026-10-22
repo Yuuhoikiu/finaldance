@@ -1,4 +1,4 @@
-﻿# WiFi 分析台启动脚本
+# WiFi 分析台启动脚本
 # 用法: 双击 start_analyzer.bat 或运行  powershell -NoProfile -ExecutionPolicy Bypass -File start_analyzer.ps1
 
 $ErrorActionPreference = "Stop"
@@ -7,7 +7,7 @@ $PY = "C:\Espressif\tools\python\v6.0.2\venv\Scripts\python.exe"
 $DIR = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SCRIPT = Join-Path $DIR "wifi_analyzer.py"
 $DB = Join-Path $DIR "scans.db"
-$SSID = "yuuhikui"
+$SSID = "FinalDance"
 $BOARD = "192.168.4.1"
 
 Write-Host ""

@@ -28,8 +28,8 @@
 static const char* TAG = "esp32_c5_app";
 
 // WiFi configuration - using values from board_config.h
-#define CONFIG_ESP_WIFI_SSID "yuuhikui"
-#define CONFIG_ESP_WIFI_PASSWORD "h4ck3rm4n"
+#define CONFIG_ESP_WIFI_SSID "FinalDance"
+#define CONFIG_ESP_WIFI_PASSWORD "finaldance"
 #define CONFIG_ESP_WIFI_CHANNEL DEFAULT_WIFI_CHANNEL
 #define CONFIG_ESP_MAX_STA_CONN 4
 
@@ -143,7 +143,7 @@ void app_main(void) {
     ESP_ERROR_CHECK(ret);
 
     // Print system info
-    ESP_LOGI(TAG, "Starting yuuhikui on %s", BOARD_NAME);
+    ESP_LOGI(TAG, "Starting FinalDance on %s", BOARD_NAME);
     ESP_LOGI(TAG, "IDF Version: %s", esp_get_idf_version());
     
     esp_chip_info_t chip_info;
