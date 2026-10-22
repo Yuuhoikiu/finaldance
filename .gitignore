@@ -1,0 +1,19 @@
+# 敏感信息 - 绝不提交
+config.json                 # DeepSeek API Key
+scans.db                    # 本地扫描数据库
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ESP-IDF 构建产物
+build/
+sdkconfig.old
+sdkconfig.defaults
+
+# IDE / 系统
+.vscode/
+.trae/
+.DS_Store
+Thumbs.db
