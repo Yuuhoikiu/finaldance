@@ -7,7 +7,56 @@
 """
 import unittest
 
-from wifi_analyzer import format_board_info, format_stream_status
+from wifi_analyzer import (
+    format_board_info, format_stream_status, assess_network, _sec_of)
+
+
+class TestSecurityAssessment(unittest.TestCase):
+    """安全评估：加密风险分级与口令隐患推断。"""
+
+    def test_open_network_critical(self):
+        level, grade, notes = assess_network("FreeWifi", "OPEN")
+        self.assertEqual(level, "critical")
+        self.assertEqual(grade, "D")
+        self.assertIn("开放网络", notes)
+
+    def test_wpa2_default_grade_a(self):
+        level, grade, notes = assess_network("MyHome", "WPA2-PSK")
+        self.assertEqual(level, "info")
+        self.assertEqual(grade, "A")
+        self.assertIn("WPA2", notes)
+
+    def test_default_naming_flag(self):
+        # JISU 命中默认口令字典 -> 从 info 降为 low
+        level, grade, notes = assess_network("JISU", "WPA2-PSK")
+        self.assertEqual(level, "low")
+        self.assertIn("JISU", notes)
+        self.assertIn("默认口令", notes)
+
+    def test_wep_critical(self):
+        level, grade, _ = assess_network("Legacy", "WEP")
+        self.assertEqual(level, "critical")
+
+    def test_wpa3_info(self):
+        level, grade, _ = assess_network("NewAP", "WPA3-SAE")
+        self.assertEqual(level, "info")
+        self.assertEqual(grade, "A")
+
+    def test_sec_of_classify(self):
+        self.assertEqual(_sec_of("WPA2-PSK")[0], "wpa2")
+        self.assertEqual(_sec_of("WPA3-SAE")[0], "wpa3")
+        self.assertEqual(_sec_of("")[0], "open")
+        self.assertEqual(_sec_of("WEP")[0], "wep")
+        self.assertEqual(_sec_of("WPA-PSK")[0], "wpa1")
+
+    def test_hidden_wpa2_low(self):
+        level, grade, _ = assess_network("HiddenNet", "WPA2-PSK", is_hidden=1)
+        self.assertEqual(level, "low")
+
+    def test_no_risk_notes_fallback(self):
+        _, _, notes = assess_network("HomeAP", "WPA2-PSK")
+        self.assertIn("WPA2", notes)
+        self.assertTrue(notes)
 
 
 class TestParseAiJson(unittest.TestCase):
