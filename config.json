@@ -1,0 +1,25 @@
+{
+  "base_url": "https://api.deepseek.com/v1",
+  "api_key": "sk-609245be170f4deba78efd25602ed46b",
+  "model": "deepseek-chat",
+  "allowed_devices": [
+    {
+      "name": "lm50",
+      "ip": "192.168.0.1",
+      "bssid": "3c:67:c9:36:73:71",
+      "ssid": "lm50"
+    },
+    {
+      "name": "JISU",
+      "ip": "1.1.1.0",
+      "bssid": "48:73:97:cc:22:50",
+      "ssid": "JISU"
+    },
+    {
+      "name": "JISU",
+      "ip": "1.1.1.5",
+      "bssid": "48:73:97:cc:22:50",
+      "ssid": "JISU"
+    }
+  ]
+}

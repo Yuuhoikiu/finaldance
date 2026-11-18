@@ -1,7 +1,3 @@
-# 敏感信息 - 绝不提交
-config.json                 # DeepSeek API Key
-scans.db                    # 本地扫描数据库
-
 # Python
 __pycache__/
 *.py[cod]
@@ -12,8 +8,16 @@ build/
 sdkconfig.old
 sdkconfig.defaults
 
+# 本地固件开发副本（源码已同步至 FinalDance/）
+ESP32-C5-J4CK3D/
+
 # IDE / 系统
 .vscode/
 .trae/
+.workbuddy/
 .DS_Store
 Thumbs.db
+WiFiAnalyzer-Admin.lnk
+
+# 软著申请材料（仅本地保留）
+output/

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-wifi_scan_gui.py — FinalDance (ESP32-C5) 扫描数据流式入库工具 · 图形界面
+wifi_scan_gui.py — yuuhikui (ESP32-C5) 扫描数据流式入库工具 · 图形界面
 
 本工具复用 wifi_scan_db.py 的入库逻辑，在电脑本地启动一个 Web 服务，
 并自动打开浏览器呈现控制界面：
@@ -362,7 +362,7 @@ INDEX_HTML = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FinalDance · 扫描数据库</title>
+<title>yuuhikui · 扫描数据库</title>
 <style>
 :root{
   --bg:#0d1017; --card:#151a24; --line:#232b3b; --line2:#31405a;
@@ -430,7 +430,7 @@ footer{margin-top:16px;color:var(--muted);font-size:11.5px}
 </style>
 </head>
 <body>
-<h1>FinalDance · 无线扫描数据库</h1>
+<h1>YUUHIKUI · 无线扫描数据库</h1>
 <div class="sub">ESP32-C5 扫描数据流式入库 · SSE + SQLite 增量更新 · BSSID 去重</div>
 
 <div class="grid">
@@ -642,7 +642,7 @@ refreshStatus(); refreshBoard(); refreshStats(); refreshTable();
 # 入口
 # ---------------------------------------------------------------------------
 def main():
-    ap = argparse.ArgumentParser(description="FinalDance 扫描数据库图形界面")
+    ap = argparse.ArgumentParser(description="yuuhikui 扫描数据库图形界面")
     ap.add_argument("--port", type=int, default=8000, help="GUI 服务端口（默认 8000）")
     ap.add_argument("--host", default="127.0.0.1", help="监听地址（默认仅本机）")
     ap.add_argument("--db", default=wifi_scan_db.DEFAULT_DB, help="数据库文件")

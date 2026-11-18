@@ -1,8 +1,8 @@
 <div align="center">
 
-# FinalDance
+# ESP32-C5 J4CK3D
 
-![ESP32-C5 Wifi](https://img.shields.io/badge/ESP32--C5-WiFi-blue.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Platform](https://img.shields.io/badge/Platform-ESP--IDF-red.svg) ![GitHub issues](https://img.shields.io/github/issues/Yuuhoikiu/finaldance) ![GitHub stars](https://img.shields.io/github/stars/Yuuhoikiu/finaldance?style=social) ![GitHub forks](https://img.shields.io/github/forks/Yuuhoikiu/finaldance?style=social)
+![ESP32-C5 Wifi](https://img.shields.io/badge/ESP32--C5-WiFi-blue.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Platform](https://img.shields.io/badge/Platform-ESP--IDF-red.svg) ![GitHub issues](https://img.shields.io/github/issues/Evil-Project-Team/ESP32-C5-J4CK3D) ![GitHub stars](https://img.shields.io/github/stars/Evil-Project-Team/ESP32-C5-J4CK3D?style=social) ![GitHub forks](https://img.shields.io/github/forks/Evil-Project-Team/ESP32-C5-J4CK3D?style=social)
 
 </div>
 
@@ -12,26 +12,26 @@
 
 ## 📡 Overview
 
-FinalDance transforms your ESP32-C5 device into a powerful WiFi analysis toolkit. With an intuitive web interface designed with a cyberpunk aesthetic, it provides real-time network scanning and packet sniffing capabilities in a portable form factor.
+ESP32-C5 J4CK3D transforms your ESP32-C5 device into a powerful WiFi analysis toolkit. With an intuitive web interface designed with a cyberpunk aesthetic, it provides real-time network scanning and packet sniffing capabilities in a portable form factor.
 
 Designed for network administrators, security researchers, and IoT developers, this toolkit offers valuable insights into your wireless environment.
 
 ## ✨ Features
 
-- **Radar Scan**: Scan and analyze WiFi networks in your vicinity
+- **R4d4r Sc4n**: Scan and analyze WiFi networks in your vicinity
   - Detect hidden networks
   - View detailed information (SSID, MAC address, signal strength, channel, security)
   - Identify WiFi spectrum usage
-
-- **Packet Sniffer**: Capture and analyze WiFi packets
+  
+- **P4ck3t Sn1ff3r**: Capture and analyze WiFi packets
   - Monitor traffic across all channels or focus on specific ones
   - Filter packets by type (management frames, data frames, control frames)
   - Real-time packet capture and display in table format
-
-- **Command Deck**: System dashboard with device information
+  
+- **C0mm4nd D3ck**: System dashboard with device information
   - Display runtime statistics
   - System status monitoring
-
+  
 - **Responsive Web Interface**:
   - Access all features through any device with a web browser
   - Cyberpunk-themed UI with visual effects
@@ -64,8 +64,8 @@ A board configuration system is included to support the different GPIO mappings 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Yuuhoikiu/finaldance
-   cd finaldance/FinalDance
+   git clone https://github.com/Evil-Project-Team/ESP32-C5-J4CK3D
+   cd ESP32-C5-J4CK3D
    ```
 
 2. Configure, build and flash:
@@ -97,17 +97,17 @@ If you're using a different ESP32-C5 board than the default ESP32-C5-DevKitC:
 ## 🚀 Usage
 
 1. Power on your ESP32-C5 device
-2. Connect to the "FinalDance" WiFi network (default password: "finaldance")
+2. Connect to the "ESP32-C5-J4CK3D" WiFi network (default password: "h4ck3rm4n")
 3. Navigate to `http://192.168.4.1` in your web browser
 4. Access the different tools through the side navigation menu:
-   - **Command Deck**: View system information
-   - **Radar Scan**: Scan for WiFi networks
-   - **Packet Sniffer**: Capture and analyze WiFi packets
-   - **System Config**: Configure device settings
+   - **C0mm4nd D3ck**: View system information
+   - **R4d4r Sc4n**: Scan for WiFi networks
+   - **P4ck3t Sn1ff3r**: Capture and analyze WiFi packets
+   - **Sy5t3m C0nfig**: Configure device settings
 
 ### WiFi Scanning
 
-- Click the "Scan For Networks" button to initiate a scan
+- Click the "Sc4n F0r N3tw0rk5" button to initiate a scan
 - View detected networks in the table, including hidden networks
 - Results show SSID, BSSID, band, channel, signal strength, and security details
 
@@ -115,15 +115,15 @@ If you're using a different ESP32-C5 board than the default ESP32-C5-DevKitC:
 
 1. Select the desired channel (1-13 or all channels)
 2. Choose a filter type (all packets, management frames, data frames, etc.)
-3. Click "Start Sniffing" to begin capturing packets
+3. Click "ST4RT SN1FF1NG" to begin capturing packets
 4. View captured packets in the table display
-5. Use "Clear Log" to reset the packet display
-6. Click "Stop Sniffing" when finished
+5. Use "CL34R L0G" to reset the packet display
+6. Click "ST0P SN1FF1NG" when finished
 
 ## 📊 Project Structure
 
 ```
-FinalDance/
+ESP32-C5-J4CK3D/
 ├── main/
 │   ├── CMakeLists.txt     # Project configuration
 │   ├── main.c             # Application entry point
@@ -156,10 +156,13 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🔧 Created By
 
-Developed by [Yuuhoikiu](https://github.com/Yuuhoikiu)
+Developed by the [Evil Project Team](https://github.com/Evil-Project-Team)
+  - 🛠 [7h30th3r0n3](https://github.com/7h30th3r0n3)  
+  - 🤖 [dagnazty](https://github.com/dagnazty)  
+  - 🦾 [Hosseios](https://github.com/Hosseios)
 
 ---
 
 <p align="center">
-  <i>FinalDance - Explore. Analyze. Understand.</i>
-</p>
+  <i>ESP32-C5 J4CK3D - Explore. Analyze. Understand.</i>
+</p> 

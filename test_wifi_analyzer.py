@@ -123,7 +123,7 @@ class TestFormatBoardInfo(unittest.TestCase):
 
     def test_old_wrong_keys_do_not_break(self):
         """早期使用的错误字段名（chip/idf/firmware）不应崩溃，回退为 ?。"""
-        info = {"chip": "ESP32-C5", "idf": "v6.0.2", "firmware": "FinalDance"}
+        info = {"chip": "ESP32-C5", "idf": "v6.0.2", "firmware": "yuuhikui"}
         label = format_board_info(info)
         self.assertIn("芯片型号 ?", label)
         self.assertIn("IDF ?", label)
